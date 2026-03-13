@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "arar-audio-archive-scraper"
+message: "If you use this repository, please cite it as part of the Open Data Armenia project."
+type: software
+authors:
+  - family-names: "Open Data Armenia"
+    given-names: "Project"
+abstract: "Scraper and dataset for the ARAR Audio Archive collection, part of the Open Data Armenia project documenting Armenian heritage worldwide."
+license: "MIT"
+keywords:
+  - Armenia
+  - Armenian heritage
+  - digital humanities
+  - metadata
+  - scraping
+  - ARAR
+  - audio archive
